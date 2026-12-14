@@ -1,0 +1,16 @@
+id:ID;name;:LABEL;domain;tier;description
+dom-acme;ACME.LOCAL;Domain;ACME.LOCAL;0;Root ACME corporate domain
+grp-da;Domain Admins;Group;ACME.LOCAL;0;Tier 0 domain administrators
+grp-dns;DnsAdmins;Group;ACME.LOCAL;0;DNS administrators on Domain Controllers
+cmp-dc01;DC01.ACME.LOCAL;Computer;ACME.LOCAL;0;Primary Domain Controller
+gpo-prod;GPO-Domain-Security;GPO;ACME.LOCAL;0;Domain-wide security policy
+cert-esc1;ACME-UserAuth-V1;CertTemplate;ACME.LOCAL;0;Legacy authentication template with SAN enabled
+usr-t0;adm_sarah;User;ACME.LOCAL;0;Dedicated Tier 0 admin
+cmp-erp;ERP01.ACME.LOCAL;Computer;ACME.LOCAL;1;Legacy ERP server
+usr-svc-erp;svc_erp;User;ACME.LOCAL;1;ERP service account
+mbx-cfo;CFO Mailbox (cfo@acme.local);Mailbox;ACME.LOCAL;1;Executive finance mailbox
+grp-it;IT Support;Group;ACME.LOCAL;2;Corporate IT helpdesk
+grp-devs;App Developers;Group;ACME.LOCAL;2;Internal software engineering team
+usr-alex;a.miller;User;ACME.LOCAL;2;Helpdesk analyst
+usr-priya;p.sharma;User;ACME.LOCAL;2;Backend developer
+usr-cfo;r.klein;User;ACME.LOCAL;2;Chief Financial Officer

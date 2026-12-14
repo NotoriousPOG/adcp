@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "type": "groups",
+    "version": 5,
+    "count": 2
+  },
+  "data": [
+    {
+      "ObjectIdentifier": "S-1-5-21-7777-8888-9999-512",
+      "Properties": {
+        "name": "DOMAIN ADMINS@BH.LOCAL",
+        "domain": "BH.LOCAL",
+        "highvalue": true,
+        "distinguishedname": "CN=Domain Admins,CN=Users,DC=bh,DC=local"
+      },
+      "Members": [
+        { "ObjectIdentifier": "S-1-5-21-7777-8888-9999-1001", "ObjectType": "User" }
+      ],
+      "Aces": [
+        {
+          "PrincipalSID": "S-1-5-21-7777-8888-9999-2050",
+          "PrincipalType": "Group",
+          "RightName": "WriteDacl",
+          "IsInherited": false
+        }
+      ]
+    },
+    {
+      "ObjectIdentifier": "S-1-5-21-7777-8888-9999-2050",
+      "Properties": {
+        "name": "HELPDESK@BH.LOCAL",
+        "domain": "BH.LOCAL",
+        "highvalue": false,
+        "distinguishedname": "CN=Helpdesk,OU=IT,DC=bh,DC=local"
+      },
+      "Members": [
+        { "ObjectIdentifier": "S-1-5-21-7777-8888-9999-3010", "ObjectType": "User" }
+      ],
+      "Aces": []
+    }
+  ]
+}

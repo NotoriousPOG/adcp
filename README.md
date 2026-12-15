@@ -2,6 +2,8 @@
 
 ADCP is a local Active Directory snapshot review tool inspired by [ANSSI AD Control Paths](https://github.com/ANSSI-FR/AD-control-paths). It uses SQLite and NetworkX, with a React interface and a Python CLI. Graphs show modeled relationships. They cannot establish effective Windows access.
 
+![Graph view of the synthetic CORP.LOCAL demo snapshot, showing shortest control paths to Tier 0 with recommended fixes](docs/screenshot.png)
+
 ## Enterprise sign-in
 
 The [enterprise deployment guide](deploy/enterprise.md) covers OpenID Connect, individual roles, mandatory MFA evidence, sign-out and private JSON Lines audit logs. This opt-in mode requires the enterprise extra, a trusted HTTPS gateway and an approved identity provider. The local setup below uses shared credentials.
@@ -65,3 +67,7 @@ For native JSON, absence of a deny marker on a typed grant means the source asse
 2. Keep the app on loopback behind a trusted local HTTPS reverse proxy. Set `ADCP_PUBLIC_ORIGIN` to the exact browser origin, for example `https://adcp.example.org`. Preserve Host, replace client-supplied forwarded headers and set the forwarded protocol to HTTPS. Keep the application port private. Test the authenticated `/api/health` endpoint through the proxy.
 3. Set request size, timeout and rate limits at the proxy. Protect logs from credentials and snapshot contents. Use [enterprise sign-in](deploy/enterprise.md) for team access. Validate the provider MFA policy and independent audit forwarding.
 4. Validate the built UI, proxy configuration, expected directory results and restore procedure in an isolated environment. Check performance with representative data volumes. Review existing snapshots against original exports because old inferences and previously lost data cannot be repaired automatically.
+
+## License
+
+ADCP is released under the [MIT License](LICENSE).
